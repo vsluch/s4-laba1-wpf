@@ -1,0 +1,23 @@
+﻿<Window x:Class="SpecApp.Views.SpecificationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Спецификация" Height="500" Width="600">
+    <DockPanel>
+        <!-- Верхняя панель поиска -->
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="10">
+            <TextBox x:Name="SearchBox" Width="300" Margin="0,0,10,0"/>
+            <Button Content="Найти" Click="Find_Click"/>
+        </StackPanel>
+
+        <!-- Дерево спецификации -->
+        <TreeView x:Name="SpecTree" Margin="10">
+            <TreeView.ContextMenu>
+                <ContextMenu>
+                    <MenuItem Header="Добавить" Click="AddMenuItem_Click"/>
+                    <MenuItem Header="Изменить" Click="EditMenuItem_Click"/>
+                    <MenuItem Header="Удалить" Click="DeleteMenuItem_Click"/>
+                </ContextMenu>
+            </TreeView.ContextMenu>
+        </TreeView>
+    </DockPanel>
+</Window>
